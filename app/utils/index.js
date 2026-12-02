@@ -123,8 +123,7 @@ function txErrorMessage(error) {
   if (/escrow contract/i.test(message)) {
     return (
       'Zilliqa has disabled legacy (zil1) transactions on mainnet, so this ' +
-      'transaction was rejected. Move your funds to an EVM address with the ' +
-      'official migration tool: https://blog.zilliqa.com/migrate-zil-from-a-legacy-account-to-zilliqa-evm/'
+      'transaction was rejected. See https://www.zilliqa.com/migration.html'
     );
   }
   return message || 'Transaction was rejected by the network.';
