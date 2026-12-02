@@ -31,20 +31,22 @@
     <z-modal
       :visible="showModal"
       :autoclose="false"
-      custom-class="p-6 max-w-lg">
-      <h3 class="font-semibold text-xl mb-4 text-gray-800">
-        <i class="eva eva-alert-triangle-outline mr-1" />
-        Zilliqa is moving ZIL to Ethereum
-      </h3>
-      <div class="text-gray-700">
-        <migration-details />
+      custom-class="p-6">
+      <div style="max-width:32rem">
+        <h3 class="font-semibold text-xl mb-4 text-gray-800">
+          <i class="eva eva-alert-triangle-outline mr-1" />
+          Zilliqa is moving ZIL to Ethereum
+        </h3>
+        <div class="text-gray-700">
+          <migration-details />
+        </div>
+        <z-button
+          rounded
+          class="w-full mt-6 mb-0"
+          @click="acknowledge">
+          I understand
+        </z-button>
       </div>
-      <z-button
-        rounded
-        class="w-full mt-6 mb-0"
-        @click="acknowledge">
-        I understand
-      </z-button>
     </z-modal>
   </div>
 </template>
