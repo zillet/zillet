@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="w-full text-left">
     <div
       class="bg-red-100 rounded w-full py-2 px-4 text-red-700 mt-4 font-semibold">
       <div class="flex items-center justify-between">
@@ -32,17 +32,19 @@
       :visible="showModal"
       :autoclose="false"
       custom-class="p-6">
-      <div style="max-width:32rem">
-        <h3 class="font-semibold text-xl mb-4 text-gray-800">
+      <div
+        class="text-left"
+        style="max-width:32rem">
+        <h3 class="font-semibold text-xl mb-4 text-red-700">
           <i class="eva eva-alert-triangle-outline mr-1" />
           Zilliqa is moving ZIL to Ethereum
         </h3>
-        <div class="text-gray-700">
+        <div class="bg-red-100 rounded p-4 text-red-700 font-semibold">
           <migration-details />
         </div>
         <z-button
           rounded
-          class="w-full mt-6 mb-0"
+          class="migration-ack w-full mt-6 mb-0"
           @click="acknowledge">
           I understand
         </z-button>
@@ -77,3 +79,12 @@ export default {
   }
 };
 </script>
+<style lang="scss" scoped>
+.migration-ack.button {
+  @apply bg-red-600;
+
+  &:hover {
+    @apply bg-red-700;
+  }
+}
+</style>
